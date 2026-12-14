@@ -1,0 +1,32 @@
+<style>
+    /*Example of descendant combinators*/
+    /* div p
+    {
+        background-color: yellow;
+    } */
+    /* Child combinators*/
+    /*div>p
+    {
+        background-color: yellow;
+    }*/
+    /*sibiling*/
+    /* div+p
+    {
+        background-color: yellow;
+    } */
+     /*general sibiling*/
+     div~p
+     {
+        background-color: yellow;
+     }
+</style>
+<div>
+    <p>This is Inside div para-1</p>
+    <p>This is Inside div para-2</p>
+    <section>
+        <p>This is inside section tag para-1</p>
+        <p>This is inside section tag para-2</p>
+    </section>
+</div>
+<p>This is outside div para-1</p>
+<p>This is outside div para-2</p>
