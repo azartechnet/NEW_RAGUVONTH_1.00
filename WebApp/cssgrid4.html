@@ -1,0 +1,33 @@
+<style>
+    .container
+    {
+        display: grid;
+        grid-template-columns:300px auto auto ;
+         /* grid-template-rows: 80px 200px 200px; */
+        background-color: aqua;
+        /* gap:10px; */
+        column-gap: 20px;
+        row-gap: 30px;
+        padding:10px;
+    }
+    .container>div
+    {
+        background-color: antiquewhite;
+        text-align: center;
+        padding:20px;
+        font-size: 30px;
+    }
+    .item1
+    {
+        /* grid-area:row-start/column-start/row-end/column-end; */
+        grid-area:1/2/2/2;
+    }
+</style>
+<div class="container">
+  <div class="item1">1</div>
+  <div>2</div>
+  <div>3</div>
+   <div>4</div>
+  <div>5</div>
+  <div>6</div>
+</div>
