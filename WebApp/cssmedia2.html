@@ -1,0 +1,44 @@
+<style>
+    body
+    {
+        margin: 0px;
+        font-family: Arial;
+    }
+    nav
+    {
+        background-color: rgb(245, 195, 195);
+        padding:15px;
+        display: flex;
+        justify-content: center;
+        gap:30px;
+    }
+    nav a
+    {
+        color:blue;
+        text-decoration: none;
+        font-size: 20px;
+    }
+    /*mobile Screen*/
+    @media screen and (max-width:600px)
+    {
+        nav
+        {
+            /* flex-direction: column; */
+            flex-direction: row;
+            align-items: center;
+            gap:15px;
+        }
+        nav a
+        {
+            font-size: 16px;
+        }
+    }
+</style>
+<body>
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Services</a>
+        <a href="">Contact</a>
+    </nav>
+</body>
